@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Tipografias -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/css/all.min.css" />
+
+    <title>Gera</title>
+  </head>
+  <body>
+    <!-- <header class="row ">
+    <div class="logo col-12 col-md-6  ">
+      <p>Marca</p>
+    </div>
+    <nav class="col-12 col-md-6 text-center">
+      <ul class="row row-cols-1 row-cols-md-auto">
+        <li><a href="">Menu1</a></li>
+        <li><a href="">Menu</a></li>
+        <li><a href="">Menu</a></li>
+        <li><a href="">Menu</a></li>
+        <li><a href="">Menu</a></li>
+      </ul>
+    </nav>
+  </header> -->
+    <!-- Falta completar responsividad con el header, se nmecesita JS para hacer que los iconos se oculten y con un icono hacerlos aparecer en la version movil -->
+    <header>
+      <!-- <details>
+      <summary>&#9776</summary>
+      <ul>
+        <li>Hola</li>
+        <li>Como</li>
+        <li>Estas</li>
+      </ul>
+    </details> -->
+      <div>
+        <a href="index.html"
+          ><img src="img/logo (1).png" alt="" style="width: 50px; margin: 15px"
+        /></a>
+      </div>
+      <nav>
+        <div>
+          <button class="icono" onclick="verLista()">&#9776;</button>
+        </div>
+
+        <ul class="lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cursos.html" class="activo">Cursos</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+        
+        </ul>
+      </nav>
+
+      <!-- <nav class="navbar navbar-expand-lg  bg-light">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuColapsable">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuColapsable">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="cursos.html">Cursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Soporte</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav> -->
+    </header>
+
+    <!-- <section class="listaCursos">
+      <article class="curso">
+        <img src="img/new1.png" alt="" />
+        <div>
+          <h2>curso prueba</h2>
+          <p>aprende sobre este curso</p>
+          <div>
+            <label>
+              <i class="fa-solid fa-clock"></i>
+              <p>15 Hrs.</p>
+            </label>
+            <label>
+              <i class="fa-solid fa-calendar"></i>
+              <p>17 de junio</p>
+            </label>
+            <label>
+              <i class="fa-solid fa-dollar-sign"></i>
+              <p>150 Bs.</p>
+            </label>
+            <i class="fa-solid fa-info-circle"></i>
+          </div>
+        </div>
+      </article>
+    </section> -->
+
+    <section class="cursosLista">
+      <div class="row justify-content-center"" >
+        <!-- <div class="col-6"> -->
+        <!-- </div> -->
+        <!-- 
+        <div class="card mb-2 col-12 col-md-6 col-xl-4" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="img/new1.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h3>Aprende React</h3>
+                <p>Por Fazt</p>
+                <div>
+                  <label>
+                    <p><i class="fa-solid fa-clock"></i>15 Hrs.</p>
+                  </label>
+                  <label>
+                    <p><i class="fa-solid fa-calendar"></i>17 de junio</p>
+                  </label>
+                  <label>
+                    <p><i class="fa-solid fa-dollar-sign"></i>Free</p>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button d-block text-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+                aria-expanded="true"
+                aria-controls="collapseOne"
+              >
+                Ver video de muestra
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#accordionExample"
+            >
+              <div class="accordion-body">
+                <iframe
+                  width="100%"
+                  height="315"
+                  src="https://www.youtube.com/embed/rLoWMU4L_qE?si=3iwVnp-kbY7IrxOr"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+          <a href="" class="info"
+            ><i class="fa-solid fa-info-circle"></i>Mas informacion</a
+          >
+        </div>
+         -->
+
+        <div class="card mb-2 col-12 col-md-6 col-xl-4" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="img/new1.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h3>Aprende React</h3>
+                <p>Por Fazt</p>
+                <div>
+                  <label
+                    ><p><i class="fa-solid fa-clock"></i>15 Hrs.</p></label
+                  >
+                  <label
+                    ><p>
+                      <i class="fa-solid fa-calendar"></i>17 de junio
+                    </p></label
+                  >
+                  <label
+                    ><p><i class="fa-solid fa-dollar-sign"></i>Free</p></label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Acordeón único para esta tarjeta -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed d-block text-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapse1"
+                aria-expanded="false"
+                aria-controls="collapse1"
+              >
+                Ver video de muestra
+              </button>
+            </h2>
+            <div id="collapse1" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <iframe
+                  class="w-100"
+                  style="height: 0; transition: height 0.3s ease"
+                  data-altura="315"
+                  src="https://www.youtube.com/embed/rLoWMU4L_qE?si=3iwVnp-kbY7IrxOr"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <a href="" class="info"
+            ><i class="fa-solid fa-info-circle"></i> Mas informacion</a
+          >
+        </div>
+
+        <div class="card mb-2 col-12 col-md-6 col-xl-4" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="img/js.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h3>Aprende JS</h3>
+                <p>Por Fazt</p>
+                <div>
+                  <label
+                    ><p><i class="fa-solid fa-clock"></i>10 Hrs.</p></label
+                  >
+                  <label
+                    ><p>
+                      <i class="fa-solid fa-calendar"></i>20 de junio
+                    </p></label
+                  >
+                  <label
+                    ><p><i class="fa-solid fa-dollar-sign"></i>70Bs</p></label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Acordeón único para esta tarjeta -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed d-block text-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapse3"
+                aria-expanded="false"
+                aria-controls="collapse3"
+              >
+                Ver video de muestra
+              </button>
+            </h2>
+            <div id="collapse3" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <iframe
+                  class="w-100"
+                  style="height: 0; transition: height 0.3s ease"
+                  data-altura="315"
+                  src="https://www.youtube.com/embed/rLoWMU4L_qE?si=3iwVnp-kbY7IrxOr"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <a href="" class="info"
+            ><i class="fa-solid fa-info-circle"></i> Mas informacion</a
+          >
+        </div>
+
+         <div class="card mb-2 col-12 col-md-6 col-xl-4" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="img/html.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h3>Aprende HTML</h3>
+                <p>Por Fazt</p>
+                <div>
+                  <label
+                    ><p><i class="fa-solid fa-clock"></i>15 Hrs.</p></label
+                  >
+                  <label
+                    ><p>
+                      <i class="fa-solid fa-calendar"></i>17 de junio
+                    </p></label
+                  >
+                  <label
+                    ><p><i class="fa-solid fa-dollar-sign"></i>Free</p></label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Acordeón único para esta tarjeta -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed d-block text-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapse4"
+                aria-expanded="false"
+                aria-controls="collapse4"
+              >
+                Ver video de muestra
+              </button>
+            </h2>
+            <div id="collapse4" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <iframe
+                  class="w-100"
+                  style="height: 0; transition: height 0.3s ease"
+                  data-altura="315"
+                  src="https://www.youtube.com/embed/rLoWMU4L_qE?si=3iwVnp-kbY7IrxOr"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <a href="" class="info"
+            ><i class="fa-solid fa-info-circle"></i> Mas informacion</a
+          >
+        </div>
+
+         <div class="card mb-2 col-12 col-md-6 col-xl-4" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="img/mysql.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h3>Aprende MySQL</h3>
+                <p>Por Fazt</p>
+                <div>
+                  <label
+                    ><p><i class="fa-solid fa-clock"></i>15 Hrs.</p></label
+                  >
+                  <label
+                    ><p>
+                      <i class="fa-solid fa-calendar"></i>17 de junio
+                    </p></label
+                  >
+                  <label
+                    ><p><i class="fa-solid fa-dollar-sign"></i>Free</p></label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Acordeón único para esta tarjeta -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed d-block text-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapse5"
+                aria-expanded="false"
+                aria-controls="collapse5"
+              >
+                Ver video de muestra
+              </button>
+            </h2>
+            <div id="collapse5" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <iframe
+                  class="w-100"
+                  style="height: 0; transition: height 0.3s ease"
+                  data-altura="315"
+                  src="https://www.youtube.com/embed/rLoWMU4L_qE?si=3iwVnp-kbY7IrxOr"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <a href="" class="info"
+            ><i class="fa-solid fa-info-circle"></i> Mas informacion</a
+          >
+        </div>
+
+         <div class="card mb-2 col-12 col-md-6 col-xl-4" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="img/java.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h3>Aprende java</h3>
+                <p>Por Fazt</p>
+                <div>
+                  <label
+                    ><p><i class="fa-solid fa-clock"></i>15 Hrs.</p></label
+                  >
+                  <label
+                    ><p>
+                      <i class="fa-solid fa-calendar"></i>17 de junio
+                    </p></label
+                  >
+                  <label
+                    ><p><i class="fa-solid fa-dollar-sign"></i>Free</p></label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Acordeón único para esta tarjeta -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed d-block text-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapse6"
+                aria-expanded="false"
+                aria-controls="collapse6"
+              >
+                Ver video de muestra
+              </button>
+            </h2>
+            <div id="collapse6" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <iframe
+                  class="w-100"
+                  style="height: 0; transition: height 0.3s ease"
+                  data-altura="315"
+                  src="https://www.youtube.com/embed/rLoWMU4L_qE?si=3iwVnp-kbY7IrxOr"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <a href="" class="info"
+            ><i class="fa-solid fa-info-circle"></i> Mas informacion</a
+          >
+        </div>
+
+
+         <div class="card mb-2 col-12 col-md-6 col-xl-4" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="img/sharp.jpg"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h3>Aprende C#</h3>
+                <p>Por Fazt</p>
+                <div>
+                  <label
+                    ><p><i class="fa-solid fa-clock"></i>15 Hrs.</p></label
+                  >
+                  <label
+                    ><p>
+                      <i class="fa-solid fa-calendar"></i>17 de junio
+                    </p></label
+                  >
+                  <label
+                    ><p><i class="fa-solid fa-dollar-sign"></i>Free</p></label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Acordeón único para esta tarjeta -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed d-block text-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapse7"
+                aria-expanded="false"
+                aria-controls="collapse7"
+              >
+                Ver video de muestra
+              </button>
+            </h2>
+            <div id="collapse7" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <iframe
+                  class="w-100"
+                  style="height: 0; transition: height 0.3s ease"
+                  data-altura="315"
+                  src="https://www.youtube.com/embed/rLoWMU4L_qE?si=3iwVnp-kbY7IrxOr"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <a href="" class="info"
+            ><i class="fa-solid fa-info-circle"></i> Mas informacion</a
+          >
+        </div>
+
+
+         <div class="card mb-2 col-12 col-md-6 col-xl-4" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="img/new1.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h3>Aprende React</h3>
+                <p>Por Fazt</p>
+                <div>
+                  <label
+                    ><p><i class="fa-solid fa-clock"></i>15 Hrs.</p></label
+                  >
+                  <label
+                    ><p>
+                      <i class="fa-solid fa-calendar"></i>17 de junio
+                    </p></label
+                  >
+                  <label
+                    ><p><i class="fa-solid fa-dollar-sign"></i>Free</p></label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Acordeón único para esta tarjeta -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed d-block text-center"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapse8"
+                aria-expanded="false"
+                aria-controls="collapse8"
+              >
+                Ver video de muestra
+              </button>
+            </h2>
+            <div id="collapse8" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <iframe
+                  class="w-100"
+                  style="height: 0; transition: height 0.3s ease"
+                  data-altura="315"
+                  src="https://www.youtube.com/embed/rLoWMU4L_qE?si=3iwVnp-kbY7IrxOr"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <a href="" class="info"
+            ><i class="fa-solid fa-info-circle"></i> Mas informacion</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer class="">
+      <div class="row align-items-center justify-content-center">
+        <div class="col-md-6 col-12 align-self-center text-center text-md-end">
+          <img src="img/logo (1).png" alt="" />
+        </div>
+        <div
+          class="col-md-6 col-12 align-self-center text-center text-md-start"
+        >
+          <p>&copy; Derechos Reservados</p>
+          <p>Desarrollado por Gera</p>
+          <p>La Paz - Bolivia</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/js/bootstrap.min.js"></script>
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

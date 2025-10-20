@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tipografias -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/css/all.min.css">
+
+  <title>Gera</title>
+</head>
+<body>
+  <!-- <header class="row ">
+    <div class="logo col-12 col-md-6  ">
+      <p>Marca</p>
+    </div>
+    <nav class="col-12 col-md-6 text-center">
+      <ul class="row row-cols-1 row-cols-md-auto">
+        <li><a href="">Menu1</a></li>
+        <li><a href="">Menu</a></li>
+        <li><a href="">Menu</a></li>
+        <li><a href="">Menu</a></li>
+        <li><a href="">Menu</a></li>
+      </ul>
+    </nav>
+  </header> -->
+  <!-- Falta completar responsividad con el header, se nmecesita JS para hacer que los iconos se oculten y con un icono hacerlos aparecer en la version movil -->
+  <header >
+    <!-- <details>
+      <summary>&#9776</summary>
+      <ul>
+        <li>Hola</li>
+        <li>Como</li>
+        <li>Estas</li>
+      </ul>
+    </details> -->
+    <div >
+      <a href="index.html"><img src="img/logo (1).png" alt="" style="width: 50px; margin: 15px;"></a>
+      
+    </div>
+    <nav>
+      <div>
+        <button class="icono" onclick="verLista()">&#9776;</button>
+      </div>
+    
+      <ul class="lista">
+        <li><a class="activo" href="index.html">Inicio</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <!-- <li><a href="">Contacto</a></li> -->
+      </ul>
+    </nav>
+    
+    <!-- <nav class="navbar navbar-expand-lg  bg-light">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuColapsable">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuColapsable">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="cursos.html">Cursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Soporte</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav> -->
+
+  </header>
+  <section class="row banner">
+    <div class="col-12">
+      <h2 >Este es el momento adecuado...</h2>
+    </div>
+    
+    <div class="col-12">
+      <button class="log" data-bs-toggle="modal" data-bs-target="#sesion">Iniciar</button>
+      <button data-bs-toggle="modal" data-bs-target="#registro">Registrarse</button> 
+    </div>
+  </section>
+
+<!-- Modal de acptacion -->
+  <div class="modal fade" id="success" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" >
+    <div class="modal-dialog" >
+      <div class="modal-content">
+        <div class="modal-body text-center py-4" style="background-color: var(--boton2);">
+          <h1 class="fs-4 text-success">Registro completado</h1>
+          <i class="fa-solid fa-circle-check fa-2x mt-3" style="color: green;"></i>
+        </div>
+
+          <!--  <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div> -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Formulario iniciar sesion con modal bootstrap -->
+  <div class="modal fade" id="sesion" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-body" style="background-color: var(--primario);">
+          <form action="" id="formulario">
+            <img src="img/logo (1).png" alt="" style="width: 150px; margin-top: 30px;">
+            <span id="error"></span>
+            <div>
+              <label for="">Usuario</label>
+              <input type="email" id="emailLogin" >
+            </div>
+            <div>
+              <label for="">Contraseña</label>
+              <input type="password" id="passLogin" >
+            </div>
+              <input class="enviar" type="submit" value="Iniciar">
+            <div>
+              <a href="" data-bs-toggle="modal" data-bs-target="#registro">Registrarse</a>
+            </div>
+          </form>
+        </div>
+      <!--  <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div> -->
+      </div>
+    </div>
+  </div>
+<!-- Fin formulario modal -->
+
+<!-- modal registro  -->
+<div class="modal fade" id="registro" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-body" style="background-color: var(--boton2);">
+          <form action="" id="formulario2">
+            <img src="img/logo (2).png" alt="" style="width: 100px;">
+             
+            <span id="error1">error al ingreas</span>
+            <div>
+              <label for="" class="campotxt">Nombre</label>
+              <input type="" id="nombre" >
+              <span id="errorNombre"></span>
+            </div>
+            <div>
+              <label for="" class="campotxt">Apellido</label>
+              <input type="" id="apellido" >
+              <span id="errorApellido"></span>
+            </div>
+            <div>
+              <label for="" class="campotxt">Telefono</label>
+              <input type="" id="telefono" >
+              <span id="errorTelefono"></span>
+            </div>
+            <div>
+              <label for="" class="campotxt">Correo</label>
+              <input type="" id="email" >
+              <span id="errorEmail"></span>
+            </div>
+            <div>
+              <label for="" class="campotxt">Contraseña</label>
+              <input type="password" id="pass" >
+              <span id="errorPass"></span>
+              <div id="textpass" style="font-size: 12px; margin-top: 5px;">
+                <label for="">Minimo: 8 caracteres - 1 mayuscula - 1 signo - 1 numero</label>
+                <label for=""></label>
+              </div>
+            </div>
+            <div>
+              <label for="" class="campotxt">Vuelva a ingresar la contraseña</label>
+              <input type="password" id="pass2" >
+              <span id="errorPass2"></span>
+            </div>
+            
+            <input class="enviar" type="submit" value="Guardar">
+            <div>
+              <a href="" data-bs-toggle="modal" data-bs-target="#sesion">Ya tengo una cuenta</a>
+            </div>
+            
+          </form>
+        </div>
+      <!--  <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div> -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Fin modal formulario -->
+
+
+
+  <!-- <form action="" id="formulario">
+    <span id="error"></span>
+    <div>
+      <label for="">Correo</label>
+      <input type="" id="email" >
+    </div>
+    <div>
+      <label for="">Contraseña</label>
+      <input type="password" id="pass" >
+    </div>
+    <input class="enviar" type="submit" value="Iniciar">
+    
+  </form> -->
+  <!-- container -->
+  <section class="row news justify-content-center">
+    <div class="col-12">
+      <h2>Novedades</h2>
+    </div>
+
+    <div class="col-md-7 col-12">
+      <div class="row">
+        <div class="col-md-6 col-12">
+          <div class="card" style="width: 100%;">
+            <img src="img/new1.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Aprende Robotica</h5>
+              <p class="card-text">Curso Basico de robotica con arduino.</p>
+              <a href="#" class="btn log">Me interesa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-12">
+          <div class="card" style="width: 100%;">
+            <img src="img/new55.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Apps Android</h5>
+              <p class="card-text">Sumergete en el desarrollo de apps</p>
+              <a href="#" class="btn log">Me interesa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-12">
+          <div class="card" style="width: 100%;">
+            <img src="img/new3.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Que es VBA?</h5>
+              <p class="card-text">Conoce las ventajas de dominar Macros VBA</p>
+              <a href="#" class="btn log">Me interesa</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-12">
+          <div class="card" style="width: 100%;">
+            <img src="img/new4.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">Diseña para el ambito empresarial</p>
+              <a href="#" class="btn log">Me interesa</a>
+            </div>
+          </div>
+        </div>
+      
+      </div>
+    </div>
+  
+    <aside class="col-md-4 col-12 " style="margin: 10px; margin-left: 20px;">
+      <div class="card" style="width: 18rem;">
+        <div class="card-header">
+          Visita nuestras paginas
+        </div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">
+            <a href="https://www.facebook.com/tuperfil" target="_blank">
+              <i class="fab fa-facebook"></i> Facebook
+            </a>
+          </li>
+          <li class="list-group-item">
+            <a href="https://www.twitter.com/tuperfil" target="_blank">
+              <i class="fab fa-x-twitter"></i> Twitter
+            </a>
+          </li>
+          <li class="list-group-item">
+            <a href="https://www.instagram.com/tuperfil" target="_blank">
+              <i class="fab fa-instagram"></i> Instagram
+            </a>
+          </li>
+          <li class="list-group-item">
+            <a href="https://www.instagram.com/tuperfil" target="_blank">
+              <i class="fa-brands fa-tiktok"></i> Tiktok
+            </a>
+          </li>
+          <li class="list-group-item">
+            <a href="https://www.instagram.com/tuperfil" target="_blank">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </li>
+          <li class="list-group-item">
+            <a href="https://www.instagram.com/tuperfil" target="_blank">
+              <i class="fa-brands fa-telegram"></i> Telegram
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+  
+
+  
+  <footer class="">
+    <div class="row align-items-center justify-content-center">
+      <div class="col-md-6 col-12 align-self-center text-center text-md-end" >
+        <img src="img/logo (1).png" alt="">
+      </div>
+      <div class="col-md-6 col-12 align-self-center text-center text-md-start">
+        <p>&copy; Derechos Reservados</p>
+        <p>Desarrollado por Gera</p>
+        <p>La Paz - Bolivia</p>
+      </div>
+    </div>    
+  </footer>
+  <script src="js/js/bootstrap.min.js"></script>
+  <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> -->
+   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

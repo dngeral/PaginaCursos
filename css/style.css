@@ -1,0 +1,515 @@
+/* los colores y fuentes van aqui, ya que se repetiran mucho
+    la forma de utilizarlos es:
+      var(--nombreVariable)
+    Ej:
+      background-color: var(--primario);
+
+    NOTA. si ves conveniente agregar una variable, no dudes en colocarlo y tambien comentar su uso
+    Att: Gerard
+*/
+:root{
+  /* variables para color */
+  --primario: #394867;
+  --secundario: #607EAA;
+  --boton1: #E4E4E4;
+  --boton2: #e4e4e475;
+  --fondo: #F5F5F5;
+  --texto: #222831;
+  --texto2: #F5F5F5;
+  /* varaibles para tipografia */
+  --fuente: font-family: "Roboto Mono", monospace;
+}
+body{
+  margin: auto;
+  padding: auto;
+  background-color: var(--fondo);
+}
+header{
+  /* esto hace que el header se mantenga fijo */
+  position:fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  /*  */
+  width: 100%;
+  height: 5em;
+  background-color: var(--primario);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header nav{
+  display: flex;
+  position: absolute;
+  right: 10px;
+  align-items: center;
+  
+}
+header nav ul{
+  display: flex;
+  gap: 20px;
+  margin-right: 40px;
+  margin-top: 15px;
+  list-style-type: none;
+}
+
+ul li{
+  height: 100%;
+  align-items: center;
+}
+ul li a{
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+  color: var(--boton1);
+  font-family: var(--fuente);
+  font-size: 20px;
+  text-transform: uppercase;
+  transition: font-weight 0.2s ease, background-color 0.3s ease, color 0.3s ease;
+  position: relative;
+}
+/* efecto mueve hacia arriba */
+ul li a:hover{
+  transform: translateY(-3px);
+  color: var(--boton2);
+  font-weight: bold;
+}
+/* Linea debajo del <a> */
+ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px; 
+  background-color: var(--boton2);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+ul li a:hover::after {
+  transform: scaleX(1);
+}
+
+ul li .activo{
+  font-weight: bold;
+  
+}
+.icono{
+  display: none;
+  position: fixed;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  top: 15px;
+}
+
+@media (max-width: 768px) {
+
+  header{
+    position:fixed;
+    z-index: 1000;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    margin-bottom: -60px;
+  }
+  .banner{
+    position: static;
+    margin-top: -100px;
+    padding: 0;
+  }
+  .icono{
+    display: block;
+  }
+  
+  header nav{
+    width: 100%;
+    height: auto;
+    position: fixed;
+    margin-top: 19em;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+  
+    
+  }
+  header nav .lista {
+    display: none;
+    flex-direction: column;
+    text-align: center;
+
+    margin: 0;
+    padding: 20px 10px;
+    width: 80%;
+    background-color: var(--fondo);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.2);
+    
+  }
+  
+  .lista li a{
+    color: var(--texto);
+  }
+  ul li a:hover{
+    transform: translateY(-3px);
+    color: var(--primario);
+    font-weight: bold;
+  }
+  .lista li .activo {
+    font-weight: bold;
+    color: var(--primario);
+  }
+ 
+
+
+  .modal{
+    position: fixed;
+    z-index: 2000;
+  }
+  footer div div img{
+    width: 70px;
+  }
+}
+/* fin mediaQuery */
+
+/* Banner section cfe*/
+.banner{
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('../img/1.webp');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--boton1);
+  margin-top: 60px;
+}
+
+button {
+  width: 200px;
+  height: 40px;
+  margin: 5px;
+  background-color: transparent;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  color: var(--boton1);
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-family: var(--fuente);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.log{
+  background-color: var(--primario);
+  color: var(--boton1);  
+  border-radius: 15px;
+  
+}
+
+button:hover{
+  background-color: var(--primario);
+  transform: translateY(+3px);
+  color: var(--boton1);
+  border-radius: 15px;
+}
+
+/* Content cfe*/
+.news{
+  margin: 10px;
+  color: var(--texto);
+  font-family: var(--fuente);
+  display: flex;
+  align-content: center;
+}
+
+div h2{
+  margin-top: 10px;
+  margin-left: 70px;
+}
+.news div .card{
+  margin-top: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  margin: 10px;
+}
+
+aside .card{
+  background-color: var(--primario);
+  color: var(--texto2);
+  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: bold;
+}
+aside .card ul .list-group-item{
+  background-color: var(--secundario);
+}
+.list-group-item a{
+  text-transform: uppercase;
+  font-size: 20px;
+  color: var(--texto2);
+  margin-left: 20px;
+}
+.list-group-item a:hover{
+  color: var(--primario);
+}
+footer{
+  height: 150px;
+  background-color: var(--secundario);
+  align-content: center;
+}
+.modal{
+    position: fixed;
+    z-index: 2000;
+  }
+/* para el fomrulario */
+form{
+  margin: auto;
+  width: auto;
+  height: auto;
+  
+ 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+form div{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+form div a{
+  text-decoration: none;
+  color: var(--secundario);
+  font-size: 15px;
+}
+form div input{
+  all: unset;
+  height: 50px;
+  width: 300px;
+  padding-left: 10px;
+  border-radius: 10px;
+  font-size: 20px;
+  border: 1px solid var(--primario);
+  box-shadow: 0px 3px 1px 1px var(--primario);
+  box-sizing: border-box;
+}
+form div .campotxt{
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  padding: 0 5px;
+  color: var(--primario);
+  background-color: var(--fondo);
+  font-weight: bold;
+}
+/* login */
+#sesion form, #sesion a{
+  color: var(--boton1);
+  
+}
+#emailLogin, #passLogin{
+  background-color: var(--boton1);
+  color: var(--texto);
+  box-shadow: 0px 3px 1px 1px var(--boton2);
+}
+#formulario div label{
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  padding: 0 5px;
+  color: var(--texto);
+  background-color: var(--boton1);
+  border-radius: 10px;
+  font-weight: bold;
+}
+#formulario .enviar{
+  background-color: var(--boton1);
+  color: var(--texto);
+}
+/* #formulario2 div input{
+  width: 300px;
+} */
+form div input:focus{
+  /* background-color: var(--boton2); */
+  box-shadow: 0px 3px 1px 1px var(--secundario);
+}
+#sesion div input:focus{
+  /* background-color: var(--boton2); */
+  box-shadow: 0px 3px 1px 1px var(--secundario);
+}
+form div span{
+  color: var(--secundario);
+}
+
+form .enviar{
+  width: 200px;
+  height: 40px;
+  background-color: var(--primario);
+  border-radius: 10px;
+  color: var(--boton1);
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-top: 10px;
+}
+form .enviar:hover{
+  background-color: var(--secundario);
+  border: none;
+}
+
+/* experimento con los input y label */
+/* 
+form div {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+form div input {
+  width: 100%;
+  padding: 12px 10px;
+  font-size: 16px;
+  border: 2px solid #4CAF50;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+form div label {
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  background: white;
+  padding: 0 5px;
+  font-size: 14px;
+  color: #4CAF50;
+}
+ */
+
+footer {
+  width: 100%;
+  min-height: 200px;
+}
+footer img{
+  width: 100px;
+}
+footer p{
+  margin: 0;
+  color: var(--texto2);
+  font-size: 1em;
+  text-transform: capitalize;
+}
+
+
+
+/* Estilos para curso */
+.listaCursos{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.curso{
+  width: 80%;
+  height: 200px;
+  margin: 10px;
+  background-color: var(--boton2);
+  border-radius: 20px;
+  display: flex;
+  font-size: 30px;
+  align-items: center;
+  text-transform: capitalize;
+
+  position: relative; /* Necesario para el efecto */
+  overflow: hidden; /* Evita que la imagen sobresalga */
+}
+.curso img{
+  flex-grow: 1;
+  margin: 0;
+  width: 200px;
+  height: 100%;
+  object-fit: cover;
+  background-color: var(--secundario);
+    border-top-left-radius: 20px; /* Redondeo en la esquina superior izquierda */
+  border-bottom-left-radius: 20px; /* Redondeo en la esquina inferior izquierda */
+
+  transition: opacity 0.5s ease-in-out; /* Suaviza la transición */
+}
+.curso:hover {
+  background-image: url('img/new1.png'); /* Reemplaza con la URL de la imagen */
+  background-size: cover;
+  background-position: left center;
+  background-color: var(--secundario);
+}
+
+.curso:hover img {
+  opacity: 0.6; /* Oculta la imagen cuando el mouse está sobre el artículo */
+}
+  
+
+.curso div{
+  flex-grow: 2;
+  padding-left: 20px;
+}
+.curso h2{
+  text-transform: uppercase;
+  font-size: 30px;
+  font-weight: bold;
+
+}
+.curso div div{
+  display: flex;
+  gap: 20px;
+  
+  margin-left: 40px;
+
+}
+.curso div div label{
+  display: flex;
+  gap: 10px;
+  font-size: 25px;
+}
+
+.accordion-item button{
+  left: -40px;
+  text-align: right;
+}
+
+
+.cursosLista{
+  margin: 150px 20px ;
+}
+
+.cursosLista .card{
+  background-color: var(--boton2);
+  border-style: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  height: auto;
+}
+.card .info{
+  text-align: right;
+  margin: 10px 10px;
+  text-transform: capitalize;
+  text-decoration: none;
+  color: var(--primario);
+}
+
+.cursosLista .card-body{
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+.card-body label{
+  margin: 3px;
+}
+.card-body label p{
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--secundario);
+}
+.card-body label p i, .info i{
+  margin: 5px;
+}
